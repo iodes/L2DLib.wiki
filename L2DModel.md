@@ -35,10 +35,10 @@ model.Physics = new L2DPhysics[] { };
 컬렉션의 키는 모션 그룹의 이름 문자열, 값은 [L2DMotion](L2DMotion)객체입니다.
 ```csharp
 // 모션 컬렉션 생성
-Dictionary<string, L2DMotion[]> motionDictionary = new Dictionary<string, L2DMotion[]>();
+var motionDictionary = new Dictionary<string, L2DMotion[]>();
 
 // 모션 리스트 생성
-List<L2DMotion> motionList = new List<L2DMotion>();
+var motionList = new List<L2DMotion>();
 motionList.Add(new L2DMotion("MOTION A"));
 motionList.Add(new L2DMotion("MOTION B"));
 motionList.Add(new L2DMotion("MOTION C"));
@@ -56,7 +56,7 @@ model.Motion = motionDictionary;
 컬렉션의 키는 표정의 이름 문자열, 값은 [L2DExpression](L2DExpression)객체입니다.
 ```csharp
 // 표정 컬렉션 생성
-Dictionary<string, L2DExpression> expressionDictionary = new Dictionary<string, L2DExpression>();
+var expressionDictionary = new Dictionary<string, L2DExpression>();
 
 // 컬렉션에 표정 추가
 expressionDictionary.Add("NAME", new L2DExpression());
