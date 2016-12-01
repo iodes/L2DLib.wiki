@@ -16,7 +16,7 @@ model.SetTexture(string[] path);
 ```
 
 ##자세 구성 설정
-생성된 모델에 자세 구성을 설정합니다.
+생성된 모델에 자세 구성을 설정합니다.  
 각 파츠에 대한 자세가 구성된 [L2DPose](L2DPose)객체 생성 후 모델에 연결합니다.
 ```csharp
 model.Pose = new L2DPose();
